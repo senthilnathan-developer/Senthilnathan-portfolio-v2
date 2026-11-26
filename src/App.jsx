@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import './styles/App.css';
-import img from './assets/senthilnathan-img.jpg';
+import img from './assets/about_img.png';
 import { FaEnvelope, FaGithub, FaGraduationCap, FaLinkedin, FaTelegramPlane } from 'react-icons/fa';
 import { GrDocumentPdf } from "react-icons/gr";
 import { SlCalender } from "react-icons/sl";
@@ -12,7 +12,7 @@ import Navbar from './components/Navbar.jsx';
 
 const terminalCommands = [
   { cmd: 'cat profile.json', output: `{\n  "name": "Senthilnathan",\n  "role": "Software Developer",\n  "roots": "Theni (Family of Weavers)",\n  "current": "IITM CDOT Samgnya"\n}` },
-  { cmd: 'npm run skills', output: `> Loading skills...\nHTML5, CSS3, SASS, JavaScript,\nBootstrap, React.js, Python, Firebase,\nCanva, Figma\n\nStatus: Online & active.` },
+  { cmd: 'npm run skills', output: `> Loading skills...\nHTML5, CSS3, SASS, JavaScript,\nBootstrap, React.js, Python, MySQL, Figma\n\nStatus: Online & active.` },
   { cmd: 'git commit -m "update portfolio"', output: `[main a8c7d91] Update portfolio theme\n 2 files changed, 452 insertions(+)\n create mode 100644 App.css` },
   { cmd: 'clear', output: '' },
 ];
@@ -184,7 +184,7 @@ function App() {
 
         <section className='about-content'>
           <motion.section className='about-img-content' variants={fadeInUp}>
-            <img className='about-img' src={img} alt="about-img" />
+            <img className='about-img' src={img} alt="Portrait of Senthilnathan" />
           </motion.section>
           <motion.section className='about-details' variants={fadeInUp}>
             <p>Hello, I’m Senthilnathan from Theni, proud of my roots in a family of weavers. I’m an alumnus of Freshworks STS Software Academy and currently a software developer at IITM CDOT Samgnya Technology Foundation, where I build responsive and user-friendly interfaces. I’m focused on gaining real-world experience now and becoming a skilled full-stack developer in the future.</p>
@@ -224,7 +224,7 @@ function App() {
           {/* Experience 1 */}
           <motion.div className="edu-card" variants={{ ...fadeInUp, ...cardHover }} whileHover="hover">
             <h2><FaBagShopping /> Experience</h2>
-            <h6>Web Development Trainee</h6>
+            <h6>Web Developer Trainee</h6>
             <p>Freshworks STS Software Academy</p>
             <span className="edu-date"><SlCalender /> 2024 - 2025</span>
           </motion.div>
@@ -265,7 +265,7 @@ function App() {
         <motion.section className='skill-content' variants={staggerContainer}>
           {[
             "HTML5", "CSS3", "SASS", "JavaScript", "Bootstrap", "React.js" , "Python",
-            "Firebase", "Canva", "Figma"
+            "MySQL", "Figma"
           ].map((skill, index) => (
             <motion.section 
               className='skill' 
@@ -364,7 +364,7 @@ function App() {
         whileInView={{ opacity: 1 }}
         transition={{ duration: 0.8 }}
       >
-        <h1>Spiritful_Senthilnathan</h1>
+        <h1>Senthilnathan E</h1>
         <p>© {currentYear} by Senthilnathan. All rights reserved.</p>
       </motion.footer>
     </section>

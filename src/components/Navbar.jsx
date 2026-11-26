@@ -30,7 +30,7 @@ function Navbar() {
       animate='visible'
     >
       <section className='my-name'>
-        <h6>Spiritful_Senthilnathan</h6>
+        <h6>Senthilnathan E</h6>
       </section>
       <button
         type="button"
